@@ -1,0 +1,14 @@
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.AssemblyInfoInputs.cache
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.AssemblyInfo.vb
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.vbproj.CoreCompileInputs.cache
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\bin\Debug\net9.0\RenAddLineApp.exe
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\bin\Debug\net9.0\RenAddLineApp.deps.json
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\bin\Debug\net9.0\RenAddLineApp.runtimeconfig.json
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\bin\Debug\net9.0\RenAddLineApp.dll
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\bin\Debug\net9.0\RenAddLineApp.pdb
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.dll
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\refint\RenAddLineApp.dll
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.pdb
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\RenAddLineApp.genruntimeconfig.cache
+C:\Users\Alexander Muniz\Documents\Exela\Codigos Exela\UrbanDale\714\CEOM Migration\vbs codes\RenAddLineApp\obj\Debug\net9.0\ref\RenAddLineApp.dll
